@@ -21,8 +21,8 @@ The Master registers the hashes of the statutary goals and objectives of the DAO
 The Slasher allows for anybody to slash participants. The goal of this contract is to nudge participants of the DAO to vote in accordance with the rules and objectives.
 
 ### Description of functions
-* **slashWrongProposer** slashes the proposer of a vote which did not get accepted by the community.
-* **slashWrongBallot** slashes the person who voted in favor of a vote which did not get accepted.
+* **slashProposer** slashes the proposer of a vote which did not get accepted by the community.
+* **slashVoter** slashes the person who voted in favor of a vote which did not get accepted.
 * **slashNotVoted** slashes the person who did not vote on a vote which he should have voted on.
 
 ### Q&A
